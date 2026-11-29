@@ -64,6 +64,7 @@ jobs:
           GH_TOKEN: ${{ secrets.DOWNLOADS_TOKEN || secrets.APPS_DOWNLOADS_TOKEN || secrets.PUBLIC_REPO_TOKEN || secrets.PUBLIC_TOKEN || secrets.RELEASE_TOKEN || secrets.GH_PAT || secrets.PAT || secrets.PAT_TOKEN || secrets.TOKEN || secrets.PERSONAL_TOKEN || secrets.ACCESS_TOKEN }}
         run: |
           if [ -z "$GH_TOKEN" ]; then echo "::warning::No DOWNLOADS_TOKEN secret — skipping apps-downloads upload"; exit 0; fi
+          if [ -z "$KEYSTORE_FILE" ]; then echo "::warning::APK is debug-signed (no KEYSTORE_BASE64) — not publishing it to apps-downloads"; exit 0; fi
           R=zamory78-max/apps-downloads
           gh release view zamoura-school-2 -R $R >/dev/null 2>&1 || gh release create zamoura-school-2 -R $R --title "زمورة سكول 2" --notes "زمورة سكول 2: تطبيق تعليميّ لتلاميذ التعليم المتوسّط. حمّل zamoura-school-2.apk وثبّته."
           gh release upload zamoura-school-2 zamoura-school-2.apk -R $R --clobber
