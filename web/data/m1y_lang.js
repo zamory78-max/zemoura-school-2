@@ -1,0 +1,65 @@
+/* Zemoura School 2 — 1AM : leçons complémentaires (français / anglais) */
+(function(){
+var P=P0,ADD=P.ADD;
+function FR(t,ic,kind,o,q,g){var c=[["🎯","Objectif",o.goal]];o.exp.forEach(function(e){c.push([e[2]||"📘",e[0],e[1]]);});o.ex.forEach(function(e,i){c.push(["✏️","Exemple "+(i+1),"<b>"+e[0]+"</b><br>"+e[1]]);});c.push(["⚠️","Erreur fréquente",o.err],["📝","À retenir",o.sum]);return P.L(t,ic,kind,c,q,g);}
+function EN(t,ic,kind,o,q,g){var c=[["🎯","Goal",o.goal]];o.exp.forEach(function(e){c.push([e[2]||"📘",e[0],e[1]]);});o.ex.forEach(function(e,i){c.push(["✏️","Example "+(i+1),"<b>"+e[0]+"</b><br>"+e[1]]);});c.push(["⚠️","Common mistake",o.err],["📝","Remember",o.sum]);return P.L(t,ic,kind,c,q,g);}
+ADD("m1_fr",{t:"Leçons complémentaires : langue",term:3},[
+FR("Le passé composé","⏮️","conjugaison",{goal:"Former le passé composé avec avoir ou être.",
+ exp:[["Formation","auxiliaire avoir ou être au présent + participe passé : j’ai mangé, elle est partie."],["Participes passés","1er groupe : -é (chanté). 2e groupe : -i (fini). 3e groupe : variés (pris, fait, vu, venu, mis, dit)."],["Avec être","verbes de mouvement (aller, venir, partir, arriver, entrer, sortir, naître, mourir, rester, tomber) et verbes pronominaux. Le participe s’accorde avec le sujet : elles sont arrivées."],["Avec avoir","pas d’accord avec le sujet : elles ont joué."]],
+ ex:[["Conjugue « venir » au passé composé avec « nous »","nous sommes venus (venues)."],["Conjugue « finir » avec « tu »","tu as fini."]],
+ err:"Utiliser avoir avec les verbes de mouvement : « il a tombé » au lieu de « il est tombé ».",sum:"Auxiliaire au présent + participe passé ; accord avec être."},
+ [["« Elles ___ parties. »",["sont","ont","est"]],["Participe passé de « prendre » :",["pris","prendu","prené"]],["« Nous ___ fini nos devoirs. »",["avons","sommes","avez"]]],["s",["avoir","être"],[["manger",0],["aller",1],["finir",0],["arriver",1],["faire",0],["tomber",1]]]),
+FR("Futur proche et passé récent","⏩","conjugaison",{goal:"Exprimer une action qui va se faire ou qui vient de se faire.",
+ exp:[["Futur proche","aller au présent + infinitif : je vais partir, nous allons étudier."],["Passé récent","venir de au présent + infinitif : je viens de manger, ils viennent d’arriver."],["Emploi","futur proche = action imminente ; passé récent = action qui vient juste de se terminer."]],
+ ex:[["Transforme au passé récent : « Le train va partir. »","Le train vient de partir."]],
+ err:"Conjuguer le second verbe : « je vais mange » au lieu de « je vais manger ».",sum:"aller + infinitif (bientôt) ; venir de + infinitif (à l’instant)."},
+ [["« Attention, il ___ pleuvoir ! »",["va","vient de","a"]],["« Je ___ finir, je suis libre. »",["viens de","vais","suis"]],["« Nous allons ___ . »",["voyager","voyageons","voyagé"]]]),
+FR("L’adjectif qualificatif et ses accords","🎨","grammaire",{goal:"Accorder l’adjectif en genre et en nombre avec le nom.",
+ exp:[["Rôle","il précise une qualité du nom : un ciel bleu, une grande maison."],["Féminin","on ajoute -e (petit → petite) ; cas particuliers : -eux → -euse (heureux → heureuse), -f → -ve (sportif → sportive), -el → -elle (naturel → naturelle)."],["Pluriel","on ajoute -s (grands) ; -eau → -eaux (beaux) ; -al → -aux (normaux)."],["Place","souvent après le nom (une robe rouge), mais certains courts avant : beau, petit, grand, jeune, vieux."]],
+ ex:[["Accorde : « des fleurs (joli) et des arbres (vert) »","des fleurs jolies et des arbres verts."]],
+ err:"Oublier l’accord au pluriel : « des enfants heureux » est juste, mais « des filles heureux » est faux (heureuses).",sum:"L’adjectif prend le genre et le nombre du nom."},
+ [["Féminin de « courageux » :",["courageuse","courageuxe","courageuxs"]],["« des ___ jardins »",["beaux","beau","beaus"]],["Féminin de « actif » :",["active","actife","activee"]]]),
+FR("Les pronoms personnels sujets et compléments","👥","grammaire",{goal:"Remplacer un nom par le pronom personnel qui convient.",
+ exp:[["Pronoms sujets","je, tu, il, elle, on, nous, vous, ils, elles."],["COD","me, te, le, la, l’, nous, vous, les : « Je vois Sami » → « Je le vois »."],["COI","me, te, lui, nous, vous, leur : « Je parle à mes parents » → « Je leur parle »."],["Place","le pronom complément se place devant le verbe."]],
+ ex:[["Remplace : « Elle donne le livre à son frère. »","Elle le donne à son frère. / Elle lui donne le livre."]],
+ err:"Écrire « leurs » pour le pronom COI ; le pronom « leur » ne prend jamais de -s.",sum:"COD : le, la, les ; COI : lui, leur — avant le verbe."},
+ [["« J’aime cette chanson » → « Je ___ aime »",["l’","lui","leur"]],["« Il téléphone à ses amis » → « Il ___ téléphone »",["leur","les","leurs"]],["Pronom sujet pluriel féminin :",["elles","ils","on"]]]),
+FR("La ponctuation et la phrase","❗","écrit",{goal:"Utiliser correctement les signes de ponctuation.",
+ exp:[["Le point","termine une phrase déclarative."],["Le point d’interrogation et d’exclamation","après une question (?) ou une émotion (!)."],["La virgule","sépare les éléments d’une énumération ou des groupes de mots."],["Les deux-points et les guillemets","pour annoncer une énumération ou une parole rapportée : Il dit : « Bonjour ! »"],["La majuscule","au début de chaque phrase et pour les noms propres."]],
+ ex:[["Ponctue : quel beau temps dit Lina viens on va au parc","« Quel beau temps ! dit Lina. Viens, on va au parc. »"]],
+ err:"Commencer une phrase par une minuscule après un point.",sum:"Majuscule au début, signe adapté à la fin."},
+ [["Après une question on met :",["?","!","."]],["Pour une énumération on utilise :",["la virgule","le point d’interrogation","les guillemets seuls"]],["Une phrase commence par :",["une majuscule","une virgule","un chiffre"]]])
+]);
+ADD("m1_en",{t:"Extra lessons: grammar and vocabulary",term:3},[
+EN("Articles: a, an and the","🅰️","grammar",{goal:"Use a, an and the correctly.",
+ exp:[["a","before a consonant sound: a book, a car, a university."],["an","before a vowel sound: an apple, an egg, an hour."],["the","for something specific or already mentioned: I have a cat. The cat is black."],["No article","before plural nouns in general and names: Cats like milk. I live in Algeria."]],
+ ex:[["Complete: I eat ___ orange every day.","an orange (vowel sound)."]],
+ err:"Saying “a apple” instead of “an apple”.",sum:"a + consonant sound, an + vowel sound, the = specific."},
+ [["___ elephant",["an","a","the a"]],["___ pen",["a","an","—"]],["The sun is ___ star.",["a","an","—"]]],["s",["a","an"],[["dog",0],["umbrella",1],["house",0],["ice cream",1],["banana",0],["owl",1]]]),
+EN("Plural nouns","🔢","grammar",{goal:"Form the plural of regular and irregular nouns.",
+ exp:[["Regular","add -s: book → books, pen → pens."],["-s, -sh, -ch, -x, -o","add -es: bus → buses, dish → dishes, watch → watches, box → boxes, tomato → tomatoes."],["Consonant + y","change y to -ies: baby → babies; but vowel + y: boy → boys."],["Irregular","man → men, woman → women, child → children, tooth → teeth, foot → feet, mouse → mice."]],
+ ex:[["Plural of: city, key, knife?","cities, keys, knives."]],
+ err:"Writing “childs” instead of “children”.",sum:"-s, -es, -ies, and learn the irregular ones."},
+ [["Plural of “box”:",["boxes","boxs","boxies"]],["Plural of “child”:",["children","childs","childes"]],["Plural of “toy”:",["toys","toies","toyes"]]],["m",[["man","men"],["foot","feet"],["mouse","mice"],["baby","babies"]]]),
+EN("The present simple","🔁","grammar",{goal:"Talk about habits and facts with the present simple.",
+ exp:[["Form","I/you/we/they + verb (I play). He/she/it + verb + s (she plays)."],["Spelling","go → goes, watch → watches, study → studies, have → has."],["Negative","don’t / doesn’t + verb: She doesn’t like milk."],["Questions","Do / Does + subject + verb: Does he walk to school?"],["Time words","always, usually, often, sometimes, never, every day."]],
+ ex:[["Make it negative: “Tom watches TV.”","Tom doesn’t watch TV."]],
+ err:"Keeping the -s after doesn’t: “She doesn’t plays” is wrong.",sum:"he/she/it + s; don’t/doesn’t + base verb."},
+ [["My father ___ to work by bus.",["goes","go","going"]],["___ you like football?",["Do","Does","Are"]],["She ___ coffee.",["doesn’t drink","don’t drink","doesn’t drinks"]]]),
+EN("Can and can’t: abilities","💪","grammar",{goal:"Talk about abilities with can and can’t.",
+ exp:[["Form","subject + can + base verb (same for all persons): I can swim, she can swim."],["Negative","can’t (cannot): He can’t ride a bike."],["Questions","Can + subject + verb? — Yes, I can. / No, I can’t."],["Other uses","asking permission: Can I open the window?"]],
+ ex:[["Ask about Lina and drawing.","Can Lina draw? — Yes, she can."]],
+ err:"Adding -s or “to”: “She cans swim” or “I can to swim” are wrong.",sum:"can + base verb, never -s, never to."},
+ [["She ___ speak three languages.",["can","cans","can to"]],["Penguins ___ fly.",["can’t","can","cans"]],["___ you play the guitar?",["Can","Do can","Are"]]]),
+EN("Have got and has got","🎒","grammar",{goal:"Talk about possessions and descriptions with have got.",
+ exp:[["Form","I/you/we/they have got (’ve got); he/she/it has got (’s got)."],["Negative","haven’t got / hasn’t got."],["Questions","Have you got a pet? — Yes, I have. / No, I haven’t."],["Uses","possessions (I’ve got a bike) and descriptions (She’s got long hair)."]],
+ ex:[["Describe your brother: brown eyes.","He has got (he’s got) brown eyes."]],
+ err:"Using “has got” with I/you/we/they.",sum:"have got for I/you/we/they, has got for he/she/it."},
+ [["My sister ___ a new phone.",["has got","have got","is got"]],["___ they got a garden?",["Have","Has","Do"]],["I ___ a brother.",["haven’t got","hasn’t got","don’t got"]]]),
+EN("This, that, these, those","👉","grammar",{goal:"Point to things near and far, singular and plural.",
+ exp:[["Near","this (singular): this book. these (plural): these books."],["Far","that (singular): that tree. those (plural): those trees."],["Questions","What’s this? — It’s a ruler. What are those? — They’re birds."]],
+ ex:[["Point to two cars far away.","Those are cars."]],
+ err:"Saying “this books” instead of “these books”.",sum:"this/these = near, that/those = far."},
+ [["___ shoes here are new.",["These","This","That"]],["Look at ___ mountain over there!",["that","these","those"]],["What are ___ ? (far)",["those","this","that"]]],["m",[["this","near, singular"],["these","near, plural"],["that","far, singular"],["those","far, plural"]]])
+]);
+})();
